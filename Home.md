@@ -5,6 +5,6 @@ This Repo is a fork from [marjaco/robotlibrary](https://github.com/marjaco/robot
 # Wikis
 The wikis are ai generated and can be founded here:
 
-**original**: https://deepwiki.com/marjaco/robotlibrary
+**original**: [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/marjaco/robotlibrary)
 
-**my version**: https://deepwiki.com/marjaco/robotlibrary
+**my version**: [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/Veicm/robotlibrary)
